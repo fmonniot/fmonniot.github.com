@@ -390,9 +390,8 @@ h1.title {
   .nav a .no { display: none; }
   .nav a.on { border-bottom: 2px solid var(--accent); }
   .side-foot { margin-top: 12px; padding-top: 0; }
-  .contact { grid-auto-flow: column; grid-template-columns: none; gap: 8px 24px; justify-content: start; padding-top: 12px; }
-  .contact .row { grid-template-columns: none; }
-  .contact .k { display: none; }
+  .contact { display: flex; flex-wrap: wrap; gap: 8px 24px; padding-top: 12px; }
+  .contact .row { display: flex; gap: 8px; white-space: nowrap; }
   .colophon { display: none; }
   h1.title { font-size: 42px; }
   .article h1 { font-size: 36px; }
@@ -403,6 +402,8 @@ h1.title {
   .job, .def { grid-template-columns: 1fr; gap: 6px; }
   .job .when { padding-top: 0; }
   .resume-head { flex-direction: column; gap: 18px; }
+  .contact { flex-direction: column; }
+  .contact .row { display: grid; grid-template-columns: 62px 1fr; gap: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
