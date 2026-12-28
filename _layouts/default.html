@@ -22,7 +22,7 @@
   {%- assign active = page.nav -%}
   {%- if active == nil and page.date -%}{%- assign active = '/writing/' -%}{%- endif -%}
 
-  <aside class="sidebar">
+  <aside class="sidebar{% if active == '/resume/' %} with-contact{% endif %}">
     <a class="brand" href="/">
       <span class="nm">François Monniot</span>
       <span class="role">{{ site.profile.role }}</span>
