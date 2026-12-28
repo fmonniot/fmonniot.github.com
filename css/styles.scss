@@ -393,6 +393,8 @@ h1.title {
   .contact { display: flex; flex-wrap: wrap; gap: 8px 24px; padding-top: 12px; }
   .contact .row { display: flex; gap: 8px; white-space: nowrap; }
   .colophon { display: none; }
+  /* Contact details only earn their space on the résumé at this size. */
+  .sidebar:not(.with-contact) .side-foot { display: none; }
   h1.title { font-size: 42px; }
   .article h1 { font-size: 36px; }
 }
